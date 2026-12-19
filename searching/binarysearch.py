@@ -167,3 +167,117 @@
 #   return count
 # result = b_search(numbers, target)
 # print("Count occurrence:", result)
+
+
+# Lesson 4 – Finding the insertion position
+
+# numbers = [10, 20, 30, 40, 50, 60, 70]
+# target = 45
+# def insertation(numbers, target):
+#   low = 0
+#   high = len(numbers)-1
+#   while low<=high:
+#     mid = (low+high)//2
+#     if numbers[mid]<target:
+#       low = mid+1
+#     else:
+#       high = mid-1
+#   return low
+
+# result = insertation(numbers, target)
+# print(result)
+
+# Exercise 1 – Single-element list
+
+# numbers = [50]
+# target = 50
+
+# def binary_search(numbers, target):
+#     low = 0
+#     high = len(numbers) - 1
+
+#     while low <= high:
+#         mid = (low + high) // 2
+
+#         if numbers[mid] == target:
+#             return mid
+#         elif target > numbers[mid]:
+#             low = mid + 1
+#         else:
+#             high = mid - 1
+
+#     return -1
+
+# result = binary_search(numbers,target)
+# print(result)
+
+# Exercise 2 – Target at the boundaries
+
+# numbers = [10, 20, 30, 40, 50]
+# target = 50 
+# def binary_search(numbers, target):
+#     low = 0
+#     high = len(numbers) - 1
+
+#     while low <= high:
+#         mid = (low + high) // 2
+
+#         if numbers[mid] == target:
+#             return mid
+#         elif target > numbers[mid]:
+#             low = mid + 1
+#         else:
+#             high = mid - 1
+
+#     return -1
+# result = binary_search(numbers, target)
+# print(result)
+
+
+# numbers = [10, 20, 20, 40, 50]
+
+# def binary_search(numbers, target):
+#     low = 0
+#     high = len(numbers) - 1
+#     first = -1
+#     while low <= high:
+#         mid = (low + high) // 2
+
+#         if numbers[mid] == target:
+#           first = mid
+#           high = mid -1
+#         elif target > numbers[mid]:
+#             low = mid + 1
+#         else:
+#             high = mid - 1
+        
+#     return first
+
+
+# targets = int(input("Enter the target value: "))
+# result = binary_search(numbers, targets)
+# print(result)
+
+
+numbers = [10, 20, 30, 40, 50, 60]
+
+def binary_search(numbers, target):
+    low = 0
+    high = len(numbers) - 1
+    first = -1
+    while low <= high:
+        mid = (low + high) // 2
+
+        if numbers[mid] == target:
+          return mid
+        elif target > numbers[mid]:
+            low = mid + 1
+        else:
+            high = mid - 1
+        
+    return low
+
+
+targets = int(input("Enter the target value: "))
+result = binary_search(numbers, targets)
+print(result)
