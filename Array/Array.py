@@ -1,0 +1,124 @@
+# An array is a data structure used to store multiple elements in a single variable.
+
+# numbers = [5, 10, 15, 20, 25]
+
+# print(numbers[2])
+# numbers[1] = 100
+# numbers.append(30)
+# numbers.insert(2,12)
+# numbers.remove(20)
+
+# print(numbers)
+
+
+# Array Traversal
+# numbers = [12, 25, 8, 40, 15, 60, 3]
+# largest = numbers[0]
+# count = 0
+# summ = 0
+
+# for i in numbers:
+#   count = count +1 
+#   summ = summ + i
+#   if i > largest:
+#     largest = i
+
+#   print(i)
+
+# print("Count: ", count)
+# print("Sum: ", summ)
+# print("Largest: ", largest)
+
+
+# Find the smallest element
+# numbers = [45, 12, 78, 5, 34, 9, 60]
+# smallest = numbers[0]
+# for i in numbers:
+#   if i < smallest:
+#     smallest = i
+# print(smallest)
+
+# Count even and odd numbers
+# numbers = [12, 7, 8, 15, 20, 33, 42, 51]
+# even = 0
+# odd = 0
+# for i in numbers:
+#   if i%2==0:
+#     even = even + 1
+#   else :
+#     odd = odd + 1
+# print("Even: ",even)
+# print("Odd: ",odd)
+
+# Reverse an Array
+
+# numbers = [10, 20, 30, 40, 50]
+# reversed_numbers = []
+# for i in range(len(numbers)-1,-1,-1):
+#   reversed_numbers.append(numbers[i])
+# print(reversed_numbers)
+
+#Two pointer technique
+# numbers = [10,20,30,40,50]
+# left = 0
+# right = len(numbers)-1
+
+# while left<right:
+#   numbers[left] ,numbers[right] = numbers[right], numbers[left]
+#   left = left +1
+#   right = right -1
+
+# print(numbers)
+
+# numbers = [5, 10, 15, 20, 25, 30]
+# left = 0
+# right = len(numbers)-1
+# while left<right:
+#   numbers[left], numbers[right] = numbers[right], numbers[left]
+#   left = left +1
+#   right = right -1
+
+# print(numbers)
+
+# Exercise - Two Sum
+
+# numbers = [2, 7, 11, 15, 20, 25]
+# target = 26
+
+# left = 0
+# right = len(numbers)-1
+# while left <= right:
+#   summ = numbers[left] + numbers[right]
+#   if summ == target:
+#     print("Answer found")
+#     print("Numbers: ", numbers[left], "and", numbers[right])
+#     print("Indices: ", left, "and", right)
+#     break
+#   elif summ < target: 
+#     left = left+1
+#   else:
+#     right = right -1
+
+# print(summ)
+
+
+# Write a function called two_sum() that:
+
+# numbers = [2, 4, 6, 8, 10, 12]
+# target = 14 
+# def two_sum(numbers, target):
+#   left = 0
+#   right = len(numbers)-1
+#   while left<right:
+#     summ = numbers[left] + numbers[right]
+#     if summ == target:
+#       print("Answer Found")
+#       return left,right
+#     elif summ < target:
+#       left = left +1
+#     else:
+#       right = right -1
+#   return -1
+
+# result = two_sum(numbers, target)
+# print(result)
