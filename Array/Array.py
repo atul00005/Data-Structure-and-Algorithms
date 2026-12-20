@@ -135,14 +135,31 @@
 #     seen.add(i)
 
 # Remove Duplicates from an Array
-numbers = [10, 20, 10, 30, 20, 40, 50, 30]
+# numbers = [10, 20, 10, 30, 20, 40, 50, 30]
 
-seen = set()
-lists = [] 
-for i in numbers:
-  if i in seen:
-    continue
-  else:
-    lists.append(i)
-    seen.add(i)
-print(lists)
+# seen = set()
+# lists = [] 
+# for i in numbers:
+#   if i in seen:
+#     continue
+#   else:
+#     lists.append(i)
+#     seen.add(i)
+# print(lists)
+
+# Find the Second-Largest Element
+# numbers = [10, 25, 5, 40, 30, 40, 15]
+# largest = numbers[0]
+# second = largest
+# for i in numbers:
+#   if largest < i:
+#     second = largest
+#     largest = i
+#   elif i > second and i!=largest:
+#     second = i
+
+# print(second)
+
+# Move Zeros to the End
+
+numbers = [0, 10, 0, 20, 30, 0, 40]
