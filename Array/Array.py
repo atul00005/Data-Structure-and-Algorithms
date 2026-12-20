@@ -122,3 +122,27 @@
 
 # result = two_sum(numbers, target)
 # print(result)
+
+
+# Lesson: Finding Duplicate Elements in an Array
+# numbers = [5, 10, 15, 10, 20, 5, 25, 30, 15]
+# seen = set()
+
+# for i in numbers:
+#   if i in seen:
+#     print("Duplicates: ", i)
+#   else:
+#     seen.add(i)
+
+# Remove Duplicates from an Array
+numbers = [10, 20, 10, 30, 20, 40, 50, 30]
+
+seen = set()
+lists = [] 
+for i in numbers:
+  if i in seen:
+    continue
+  else:
+    lists.append(i)
+    seen.add(i)
+print(lists)
