@@ -161,5 +161,17 @@
 # print(second)
 
 # Move Zeros to the End
-
 numbers = [0, 10, 0, 20, 30, 0, 40]
+
+index = 0
+
+for i in range(len(numbers)):
+    if numbers[i] != 0:
+        numbers[index] = numbers[i]
+        index += 1
+
+while index < len(numbers):
+    numbers[index] = 0
+    index += 1
+
+print(numbers)
