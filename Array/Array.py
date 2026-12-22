@@ -185,3 +185,18 @@
 
 # numbers[0] = a
 # print(numbers)
+
+# Find the Missing Number
+
+# numbers = [1, 2, 3, 5, 6]
+# summ = 0
+
+# for i in range(7):
+#   summ += i
+
+# excepted = 0
+# for i in numbers:
+#   excepted +=  i
+
+# missing = excepted - summ
+# print("missing", missing)
