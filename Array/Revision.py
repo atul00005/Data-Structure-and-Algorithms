@@ -63,3 +63,6 @@
 #     second = numbers[i]
 # print("Smallest: ", smallest)
 # print("Second Smallest: ", second)
+
+# Problem 7 – Remove Duplicates Without Using set()
+numbers = [10, 20, 10, 30, 20, 40, 50, 30]
