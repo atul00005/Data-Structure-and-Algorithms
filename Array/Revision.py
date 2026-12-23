@@ -1,3 +1,4 @@
+#----------------------Beginner Problem---------------
 # Problem 1 – Find the sum of array elements
 # numbers = [12, 25, 8, 15, 20]
 # summ = 0
@@ -37,14 +38,28 @@
 # print(r)
 
 # Problem 5 – Search an Element in an Array
-numbers = [15, 25, 35, 45, 55, 65, 75]
-target = 55
-found = False
-def rr(numbers, target):
-  for i in range(len(numbers)):
-    if target == numbers[i]:
-      return i
-  return -1
+# numbers = [15, 25, 35, 45, 55, 65, 75]
+# target = 55
+# found = False
+# def rr(numbers, target):
+#   for i in range(len(numbers)):
+#     if target == numbers[i]:
+#       return i
+#   return -1
 
-result = rr(numbers, target)
-print(result)
+# result = rr(numbers, target)
+# print(result)
+
+#--------------Intermediate Problem---------------------------
+# Problem 6 – Find the Second-Smallest Distinct Element
+# numbers = [25, 10, 40, 5, 30, 5, 15]
+# smallest = numbers[0]
+# second = float("inf")
+# for i in range(len(numbers)):
+#   if smallest > numbers[i]:
+#     second = smallest
+#     smallest = numbers[i]
+#   elif numbers[i]<second and numbers[i]!=smallest:
+#     second = numbers[i]
+# print("Smallest: ", smallest)
+# print("Second Smallest: ", second)
