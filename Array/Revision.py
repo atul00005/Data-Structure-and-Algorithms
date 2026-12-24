@@ -71,3 +71,32 @@
 #   if i not in l:
 #     l.append(i)
 # print(l)
+
+# Problem 8 – Find all pairs with a given sum
+# numbers = [2, 4, 3, 5, 7, 8, 1]
+# target = 9
+# for i in range(len(numbers)):
+#   for j in range(i+1, len(numbers)):
+#     if numbers[i] + numbers[j] ==target:
+#       print(numbers[i],numbers[j])
+
+# Problem 9 – Move all negative numbers to the beginning
+# numbers = [10, -5, 20, -8, 15, -3, 7]
+# positive = []
+# negative = []
+# for i in range(len(numbers)):
+#   if numbers[i] < 0:
+#     negative.append(numbers[i])
+#   else:
+#     positive.append(numbers[i])
+
+# result = negative + positive
+# print(result)
+
+# Problem 10 – Rotate an array left by K positions
+# numbers = [10, 20, 30, 40, 50]
+# k = 2
+# first = numbers[:k]
+# remaining = numbers[k:]
+# result = remaining + first
+# print(result)
